@@ -1,4 +1,4 @@
-# Week-04: The Pattern Discovery Engine
+# The Pattern Discovery Engine
 
 ## Project Overview
 This repository contains the unsupervised machine learning solution for the Week 04 Capstone Project: The Pattern Discovery Engine. It builds a customer segmentation system using K-Means clustering, Elbow analysis, Silhouette scores, and PCA dimensionality reduction.
